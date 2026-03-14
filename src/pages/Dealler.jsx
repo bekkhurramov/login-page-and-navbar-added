@@ -1,6 +1,7 @@
-import React, { useState } from 'react';
+import  { useState } from 'react';
 import Sidebar from '../components/Sidebar.jsx';
 import { initialDealers } from "../data/data.js";
+
 
 export default function Dealer() {
     const [data, setData] = useState(initialDealers);
@@ -11,6 +12,10 @@ export default function Dealer() {
             item.name.toLowerCase().includes(val) ||
             item.person.toLowerCase().includes(val)
         );
+        setData(res);
+    }
+    function deleteProduct(id){
+        const res =data.filter(value => value.id !== id);
         setData(res);
     }
 
@@ -33,6 +38,7 @@ export default function Dealer() {
             setData(res);
         }
     }
+
 
     return (
         <div className="flex bg-[#F8F9FB] min-h-screen">
@@ -132,7 +138,7 @@ export default function Dealer() {
                                 <div className="flex justify-end gap-[16px] pr-[24px]">
                                     <img src="/reiv.svg" className="w-[20px] " alt=""/>
                                     <img src="/pencel.svg" className="w-[20px] " alt=""/>
-                                    <img src="/delete-red.svg" className="w-[20px]"  alt=""/>
+                                    <img onClick={() => deleteProduct(dealer.id)}  src="/delete-red.svg" className="w-[20px]"  alt=""/>
                                 </div>
                             </div>
                         ))}
