@@ -55,7 +55,7 @@ export default function Dealer() {
 
                 <div className="bg-white p-[20px] rounded-[15px] mb-[20px] border border-[#E5E7EB]">
                     <div className="flex  mb-[16px] bg-[#FFFFFF] border border-[#E5E7EB] rounded-[12px] px-[12px]">
-                        <img src="/search.svg" alt="" className="ml-[-12px]" />
+                        <img src="/searchc.svg" alt="" className="ml-[-12px]" />
                         <input
                             type="text"
                             placeholder="Diller nomi yoki mas'ul shaxs bo'yicha qidirish..."
